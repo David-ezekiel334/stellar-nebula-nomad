@@ -63,7 +63,6 @@ mod player_segmentation;
 mod pvp_combat;
 /// Server-side anti-cheat detection, scoring, review and appeals for PvP (Issue #593).
 pub mod anti_cheat;
-mod referral_system;
 /// Referral codes, tracking, rewards and anti-abuse (#701).
 pub mod referral_system;
 /// Rate-limited resource minting and the player balance ledger.
@@ -281,6 +280,7 @@ pub use anti_cheat::{
     Severity as AntiCheatSeverity, APPEAL_WINDOW_SECS as DEFAULT_APPEAL_WINDOW_SECS,
     DEFAULT_PERMANENT_BAN_THRESHOLD, DEFAULT_REVIEW_THRESHOLD, DEFAULT_TEMP_BAN_THRESHOLD,
     DEFAULT_WARNING_THRESHOLD, MAX_SCORE as ANTI_CHEAT_MAX_SCORE,
+};
 // Issue #592 — combat replay storage, playback and sharing.
 pub use combat_replay::{
     deserialize_replay, get_replay, get_replay_bundle, get_replay_by_share, get_replay_frame,
